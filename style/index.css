@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+:root {
+  --primmary-color: #00df82;
+  --secondary-color: #030f0f;
+  --third-color: #ffffff;
+}
+
+body {
+  background: linear-gradient(90deg, #09203f 0%, #1eae98 100%);
+  color: var(--primmary-color);
+  font-family: "Open Sans", sans-serif;
+}
+
+.navbar {
+  background-color: rgba(255, 255, 255, 0.071);
+  position: relative;
+  padding: 1rem;
+  backdrop-filter: blur(5px);
+  font-family: "Open Sans", sans-serif;
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  color: #00df82;
+}
+
+.navbar ul li {
+  display: inline;
+}
+
+.navbar ul li a {
+  color: var(--primmary-color);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar ul li a:hover {
+  color: var(--third-color);
+  transition: 0.3s;
+}
+
+.main-content {
+  text-align: center;
+  font-family: "Stack Sans Notch", sans-serif;
+}
+
+.profile img {
+  border-radius: 50%;
+  height: 250px;
+  width: 250px;
+  margin-top: 1rem;
+}
+
+.desc {
+  margin: 1rem;
+  font-size: 20px;
+}
+
+.overview {
+  margin: 1rem;
+  font-size: 25px;
+}
+
+.box {
+  background-color: rgba(255, 255, 255, 0.071);
+  padding: 1rem;
+  margin: 1rem;
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.skills,
+.experience {
+  margin: 1rem;
+  font-size: 20px;
+  text-align: left;
+  display: inline-block;
+}
+
+.box h3 {
+  margin-bottom: 0.5rem;
+  font-size: 24px;
+  text-align: center;
+}
+
+.box ul {
+  list-style-type: "+";
+  padding-left: 1.5rem;
+}
+
+.box li {
+  padding-left: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer {
+  text-align: right;
+  margin: 1rem;
+}
+
+hr {
+  border: 1px solid black;
+  margin: 1rem;
+}
